@@ -16,6 +16,7 @@ Live web app: **[https://campcabinquiz.com/](https://campcabinquiz.com/)**
 - **[All 20 Camp Half-Blood Cabins Guide](https://campcabinquiz.com/camp-half-blood-cabins)** — Complete reference covering the original 12 Olympian cabins plus the post-Titan War cabins through Cabin 20 (Hecate).
 - **[Cabin 3: Poseidon Field Dossier](https://campcabinquiz.com/cabins/poseidon-cabin-3)** — Sea-stone architecture, hydrokinesis powers, personal loyalty fatal flaw, and camp alliances.
 - **[Cabin 6: Athena Field Dossier](https://campcabinquiz.com/cabins/athena-cabin-6)** — Library workshop, tactical mastery, hubris fatal flaw, and Annabeth Chase lore.
+- **[Cabin 7: Apollo Field Dossier](https://campcabinquiz.com/cabins/apollo-cabin-7)** — Golden sunlit architecture, healing, archery and music powers, and Will Solace lore.
 - **[Cabin 13: Hades Field Dossier](https://campcabinquiz.com/cabins/hades-cabin-13)** — Obsidian architecture, shadow travel and underworld powers, grudge fatal flaw, and Nico di Angelo lore.
 
 ## Privacy & Architecture
